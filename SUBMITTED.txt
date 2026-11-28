@@ -1,0 +1,5 @@
+submission: 01a2203d-c78a-7357-93d6-f6e816a39537
+competition: diff-speed-01-run-20261126
+submitted commit: fbe596bd985695328ae7d2efa811bd5340db0267
+submitted: 2026-11-28 (WIB) by parent finisher under rifki approval
+stage at submit: checked, 25 pass / 0 fail
